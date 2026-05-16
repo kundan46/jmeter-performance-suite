@@ -1,0 +1,5 @@
+jmeter.log
+reports/results/*
+reports/html/*
+!reports/results/.gitkeep
+!reports/html/.gitkeep
